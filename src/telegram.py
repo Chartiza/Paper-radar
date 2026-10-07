@@ -70,17 +70,20 @@ def build_telegram_message(papers):
         messages = [
             (
                 "Good morning, Researcher! ☀️\n\n"
+                f"{today}\n"
                 "The literature gods are quiet today. 💤\n"
                 "Paper Radar found nothing worth "
                 "disturbing your coffee for."
             ),
             (
                 "Good morning, Researcher! ☀️\n\n"
+                f"{today}\n"
                 "A suspiciously peaceful morning. ☕\n"
                 "No new papers matched your radar today."
             ),
             (
                 "Good morning, Researcher! ☀️\n\n"
+                f"{today}\n"
                 "The academic universe is taking a day off. 🛁\n"
                 "No new papers for you this morning."
             ),
