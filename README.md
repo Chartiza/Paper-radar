@@ -1,10 +1,5 @@
 # Paper Radar v1
 
-conda activate paper-radar
-python run.py --days 3
-export OPENALEX_API_KEY="sqtWKdP72UbW0zGZ4rpumh"
-echo $OPENALEX_API_KEY
-
 ## Overview
 
 **Paper Radar** is a lightweight research-paper monitoring tool designed to retrieve, filter, deduplicate, and summarize newly published scientific literature relevant to a researcher’s interests.
