@@ -3,6 +3,10 @@ name: Paper Radar
 on:
   workflow_dispatch:
 
+  schedule:
+    - cron: "30 8 * * *"
+      timezone: "Europe/Tallinn"
+
 jobs:
   run-paper-radar:
     runs-on: ubuntu-24.04

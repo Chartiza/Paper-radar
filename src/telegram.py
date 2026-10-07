@@ -1,7 +1,7 @@
 import os
 import random
 import requests
-
+from datetime import datetime
 
 TELEGRAM_BOT_TOKEN = os.getenv(
     "TELEGRAM_BOT_TOKEN"
@@ -11,6 +11,9 @@ TELEGRAM_CHAT_ID = os.getenv(
     "TELEGRAM_CHAT_ID"
 )
 
+today = datetime.now().strftime(
+    "%A, %d %B %Y"
+)
 
 def pluralize(count, singular, plural=None):
     """
@@ -93,6 +96,10 @@ def build_telegram_message(papers):
 
     lines.append(
         "Good morning, Researcher! ☀️"
+    )
+
+    lines.append(
+        f"{today}"
     )
 
     lines.append("")
