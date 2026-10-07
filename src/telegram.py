@@ -78,7 +78,7 @@ def build_telegram_message(papers):
             ),
             (
                 "Good morning, Researcher! ☀️\n\n"
-                "The academic universe is taking a day off. 🌌\n"
+                "The academic universe is taking a day off. 🛁\n"
                 "No new papers for you this morning."
             ),
         ]
@@ -108,7 +108,7 @@ def build_telegram_message(papers):
 
     lines.append(
         f"🦖 {len(author_papers)} "
-        f"{pluralize(len(author_papers), 'Rob Finn paper')}"
+        f"{pluralize(len(author_papers), 'author paper')}"
     )
 
     lines.append(
@@ -139,11 +139,11 @@ def build_telegram_message(papers):
 
         if link:
             lines.append(
-                f"• {title}\n  {link}"
+                f"• {title}\n  {link}\n"
             )
         else:
             lines.append(
-                f"• {title}"
+                f"• {title}\n"
             )
 
     return "\n".join(lines)
