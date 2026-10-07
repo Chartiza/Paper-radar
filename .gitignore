@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Conda / virtual environments
+.env
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Secrets
+.env.*
+secrets.*
+*.key
+
+# Generated output
+output/*.csv
+output/*.md
+
+# Keep the output folder itself
+!output/.gitkeep

@@ -1,0 +1,82 @@
+lookback_days: 2
+
+
+# ==================================================
+# Selected journals
+# ==================================================
+
+journals:
+
+  - name: Nature Microbiology
+    openalex_id: S2764926557
+
+  - name: Nature Reviews Microbiology
+    openalex_id: S56802129
+
+
+# ==================================================
+# Followed authors
+# ==================================================
+
+authors:
+
+  - name: Rob Finn
+    openalex_id: A5104045098
+
+
+# ==================================================
+# Research topics
+# ==================================================
+
+topics:
+
+  microbiome:
+    primary_keywords:
+      - gut microbiome
+
+    secondary_keywords:
+      - community dynamics
+      - ecological dynamics
+      - niche occupation
+      - niche monopolization
+
+  viverna:
+    primary_keywords:
+      - RFN20
+    secondary_keywords:
+      - microorganisms
+  archaea:
+    primary_keywords:
+      - archaea
+      - methanogenesis
+
+    secondary_keywords:
+      - human gut
+
+# ==================================================
+# bioRxiv
+# ==================================================
+
+biorxiv:
+  enabled: false
+
+
+# ==================================================
+# Weather
+# ==================================================
+
+weather:
+  enabled: true
+  location: Tartu
+  latitude: 58.3776
+  longitude: 26.7290
+  timezone: Europe/Tallinn
+
+
+# ==================================================
+# Output
+# ==================================================
+
+output:
+  csv: output/papers.csv
+  markdown: output/latest_papers.md
