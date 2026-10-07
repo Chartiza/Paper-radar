@@ -4,6 +4,7 @@ import pandas as pd
 import os
 
 from src.biorxiv import fetch_biorxiv_papers
+from src.telegram import send_paper_radar_report
 
 from src.normalize import (
     normalize_openalex_paper,
@@ -480,3 +481,23 @@ print("  output/papers.csv")
 print("  output/latest_papers.md")
 
 print("=" * 45)
+
+# ==================================================
+# Send Telegram report
+# ==================================================
+
+try:
+
+    send_paper_radar_report(
+        unique_papers
+    )
+
+    print(
+        "Telegram report sent successfully."
+    )
+
+except Exception as error:
+
+    print(
+        f"Telegram report failed: {error}"
+    )
