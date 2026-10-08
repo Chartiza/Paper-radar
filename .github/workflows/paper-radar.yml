@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
   schedule:
-    - cron: "40 13 * * *"
+    - cron: "55 13 * * *"
       timezone: "Europe/London"
 
 jobs:
