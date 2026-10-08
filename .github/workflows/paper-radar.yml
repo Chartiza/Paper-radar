@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
 
   schedule:
-    - cron: "30 8 * * *"
-      timezone: "Europe/Tallinn"
+    - cron: "16 12 * * *"
+      timezone: "Europe/London"
 
 jobs:
   run-paper-radar:
