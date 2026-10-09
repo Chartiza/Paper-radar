@@ -26,9 +26,23 @@ authors:
   - name: Elin Org
     openalex_id: A5015217861
 
-  - name: Me
+  - name: Me!
     openalex_id: A5094108969
 
+  - name: Ami Siddharth Bhatt
+    openalex_id: A5080667439
+
+  - name: Nicola Segata
+    openalex_id: A5104669843
+
+  - name: Ruth Ley
+    openalex_id: A5121189834
+
+  - name: Gene Tyson
+    openalex_id: A5050640033
+
+  - name: Leo Lahti
+    openalex_id: A5082648063
 
 # ==================================================
 # Research topics
