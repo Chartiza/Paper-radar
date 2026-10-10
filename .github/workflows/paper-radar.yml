@@ -40,7 +40,7 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          LOOKBACK_DAYS: ${{ inputs.days || '1' }}
+          LOOKBACK_DAYS: ${{ inputs.days || '2' }}
         run: |
           python run.py --days "$LOOKBACK_DAYS"
 

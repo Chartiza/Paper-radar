@@ -65,6 +65,7 @@ topics:
       - RFN20
     secondary_keywords:
       - microorganisms
+  
   archaea:
     primary_keywords:
       - archaea
@@ -73,12 +74,20 @@ topics:
     secondary_keywords:
       - human gut
 
+  species:
+    primary_keywords:
+      - microbial species
+    secondary_keywords:
+      - within species diversity
+      - species structure
+      - species concept
+
 # ==================================================
 # bioRxiv
 # ==================================================
 
 biorxiv:
-  enabled: false
+  enabled: true
 
 
 # ==================================================
