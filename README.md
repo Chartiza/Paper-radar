@@ -9,7 +9,7 @@ You can create your own copy and customize it **without installing Python or kee
 ### 1. Copy the project to your GitHub
 
 1. Sign in to [GitHub](https://github.com).
-2. Open this Paper Radar repository, give it a like! 
+2. Open this Paper Radar repository, give it a ⭐ star 
 3. Click Fork in the upper-right corner.
 4. Select your GitHub account as the owner.
 5. Click Create fork.
