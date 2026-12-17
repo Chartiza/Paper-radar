@@ -10,10 +10,11 @@ You can create your own copy and customize it **without installing Python or kee
 
 1. Sign in to [GitHub](https://github.com).
 2. Open this Paper Radar repository, give it a like! 
-3. If you see **Use this template → Create a new repository**, click it. Otherwise, download **Code → Download ZIP**, create a new GitHub repository, and upload the extracted project files, including `.github/workflows/`.
-4. Name your repository (for example, `my-paper-radar`) and create it. Keep the default branch named `main`.
+3. Click Fork in the upper-right corner.
+4. Select your GitHub account as the owner.
+5. Click Create fork.
 
-> Each user needs their **own repository and credentials**. Do not copy someone else's API tokens or secrets.
+> You now have your own copy of Paper Radar, which you can customize without changing the original project.
 
 ### 2. Choose your papers
 
